@@ -6,39 +6,24 @@ var numIslands = function(grid) {
     const rows = grid.length;
     const cols = grid[0].length;
 
-    const dx = [-1, 1, 0, 0];
-    const dy = [0, 0, -1, 1];
-
     const visited = Array.from({ length: rows }, () => Array(cols).fill(false));
-    const queue = [];
-    let head = 0;
     let count = 0;
 
-    function bfs(y, x) {
-        queue.push([y, x]);
+    function dfs(y, x) {
+        if (y < 0 || y >= rows || x < 0 || x >= cols || visited[y][x] || grid[y][x] === '0') return;
 
-        while (head < queue.length) {
-            const [y, x] = queue[head++];
+        visited[y][x] = true;
 
-            for (let i = 0; i < 4; i++) {
-                const nx = x + dx[i];
-                const ny = y + dy[i];
-
-                if (nx < 0 || nx >= cols || ny < 0 || ny >= rows) continue;
-                if (visited[ny][nx]) continue;
-
-                if (grid[ny][nx] === '1') {
-                    queue.push([ny, nx]);
-                }
-                visited[ny][nx] = true;
-            }
-        }
+        dfs(y + 1, x);
+        dfs(y - 1, x);
+        dfs(y, x + 1);
+        dfs(y, x - 1);
     }
 
     for (let i = 0; i < rows; i++) {
         for (let j = 0; j < cols; j++) {
             if (grid[i][j] === '1' && !visited[i][j]) {
-                bfs(i, j);
+                dfs(i, j);
                 count++;
             }
         }
