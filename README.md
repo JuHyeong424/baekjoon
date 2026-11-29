@@ -64,6 +64,7 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 | [0062-unique-paths](https://github.com/JuHyeong424/baekjoon/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/JuHyeong424/baekjoon/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/JuHyeong424/baekjoon/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/JuHyeong424/baekjoon/tree/master/0070-climbing-stairs) |
 | [0367-valid-perfect-square](https://github.com/JuHyeong424/baekjoon/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/JuHyeong424/baekjoon/tree/master/0509-fibonacci-number) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/JuHyeong424/baekjoon/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
@@ -170,6 +171,7 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/JuHyeong424/baekjoon/tree/master/0062-unique-paths) |
+| [0070-climbing-stairs](https://github.com/JuHyeong424/baekjoon/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/JuHyeong424/baekjoon/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/JuHyeong424/baekjoon/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/JuHyeong424/baekjoon/tree/master/1137-n-th-tribonacci-number) |
@@ -181,6 +183,7 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/JuHyeong424/baekjoon/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/JuHyeong424/baekjoon/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/JuHyeong424/baekjoon/tree/master/1137-n-th-tribonacci-number) |
 ## Stack
