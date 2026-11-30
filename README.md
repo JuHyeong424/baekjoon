@@ -9,6 +9,7 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 | [0001-two-sum](https://github.com/JuHyeong424/baekjoon/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/JuHyeong424/baekjoon/tree/master/0011-container-with-most-water) |
 | [0049-group-anagrams](https://github.com/JuHyeong424/baekjoon/tree/master/0049-group-anagrams) |
+| [0054-spiral-matrix](https://github.com/JuHyeong424/baekjoon/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/JuHyeong424/baekjoon/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/JuHyeong424/baekjoon/tree/master/0066-plus-one) |
 | [0079-word-search](https://github.com/JuHyeong424/baekjoon/tree/master/0079-word-search) |
@@ -199,6 +200,7 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/JuHyeong424/baekjoon/tree/master/0054-spiral-matrix) |
 | [0735-asteroid-collision](https://github.com/JuHyeong424/baekjoon/tree/master/0735-asteroid-collision) |
 | [2390-removing-stars-from-a-string](https://github.com/JuHyeong424/baekjoon/tree/master/2390-removing-stars-from-a-string) |
 ## Design
@@ -285,6 +287,7 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/JuHyeong424/baekjoon/tree/master/0054-spiral-matrix) |
 | [0079-word-search](https://github.com/JuHyeong424/baekjoon/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/JuHyeong424/baekjoon/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/JuHyeong424/baekjoon/tree/master/0695-max-area-of-island) |
